@@ -1,0 +1,5 @@
+:80 {
+	root * /srv/www
+	insistent X-Frame-Options DENY
+	file_server
+}

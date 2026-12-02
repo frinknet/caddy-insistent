@@ -1,0 +1,12 @@
+:80 {
+	root * /srv/www
+
+	# headers a site cannot remove, even with its own header directive
+	insistent {
+		header X-Frame-Options DENY
+		header X-Content-Type-Options nosniff
+		header Referrer-Policy no-referrer
+	}
+
+	file_server
+}

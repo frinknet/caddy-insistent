@@ -1,0 +1,3 @@
+insistent {
+	header X-Frame-Options
+}

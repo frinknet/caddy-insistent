@@ -1,0 +1,7 @@
+:80 {
+	root * /srv/www
+	insistent {
+		restrict_dir root
+	}
+	file_server
+}

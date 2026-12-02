@@ -1,0 +1,10 @@
+:80 {
+	root * /srv/www
+	insistent {
+		header X-Frame-Options DENY
+	}
+	handle {
+		header X-Frame-Options SAMEORIGIN
+		file_server
+	}
+}

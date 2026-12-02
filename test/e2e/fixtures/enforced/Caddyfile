@@ -1,0 +1,9 @@
+:80 {
+	root * /srv/www
+	insistent {
+		header X-Frame-Options DENY
+		header X-Content-Type-Options nosniff
+	}
+	header X-Frame-Options SAMEORIGIN
+	file_server
+}

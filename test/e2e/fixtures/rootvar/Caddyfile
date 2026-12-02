@@ -1,0 +1,8 @@
+:80 {
+	root * /srv/www/pub
+	insistent {
+		restrict_dir root
+	}
+	templates
+	file_server
+}
